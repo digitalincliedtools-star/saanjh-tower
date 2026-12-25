@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saanjh Residences | 84 homes that face the evening</title>
+<meta name="description" content="Saanjh is a 21-floor residential tower concept. Fly down to the site, watch it rise, pick a floor and step into its living room at dusk.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2310142b'/%3E%3Cpath d='M3 17h18M6 17a6 6 0 0 1 12 0M12 5v3' fill='none' stroke='%23f0a868' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/clouds.jpg">
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+
+<header class="bar">
+  <a class="mark" href="#top" aria-label="Saanjh Residences, back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17h20M5 17a7 7 0 0 1 14 0M12 3v4M4.5 6.5l2.6 2.6M19.5 6.5l-2.6 2.6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+    <span>Saanjh</span>
+  </a>
+  <nav class="bar-nav" aria-label="Sections">
+    <a href="#tower" data-goto="0.66">The tower</a>
+    <a href="#homes" data-goto="0.95">Homes</a>
+    <a href="#plans">Plans</a>
+    <a href="#location">Location</a>
+    <a href="#amenities">Amenities</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <button class="btn btn-light" type="button" data-book>Book a visit</button>
+</header>
+
+<main id="top">
+  <section class="flight" id="flight" aria-label="Fly down to the tower">
+    <div class="stage" id="stage">
+
+      <div class="scene scene-tower" id="sceneTower">
+        <img class="fit" src="assets/img/site.jpg" alt="" id="imgSite">
+        <img class="fit tower-rise" src="assets/img/tower.jpg" alt="" id="imgRise">
+        <img class="fit tower-full" src="assets/img/tower.jpg" alt="Saanjh tower at dusk, 21 floors of homes with lit balconies" id="imgTower">
+        <div class="fit bands" id="bands" role="group" aria-label="Floors of the tower"></div>
+        <div class="fit rise-ui" aria-hidden="true">
+          <div class="rise-line" id="riseLine"><span id="riseCount">Floor 1</span></div>
+          <div class="floor-tag" id="floorTag"></div>
+        </div>
+      </div>
+
+      <div class="scene scene-aerial" id="sceneAerial">
+        <img class="fit" src="assets/img/aerial.jpg" alt="Aerial view of the plot beside a tree-lined avenue">
+      </div>
+
+      <div class="scene scene-clouds" id="sceneClouds">
+        <img class="fit" src="assets/img/clouds.jpg" alt="">
+      </div>
+
+      <div class="hero" id="hero">
+        <h1>Saanjh</h1>
+        <p>Eighty-four homes that face the evening.</p>
+      </div>
+      <p class="scroll-hint" id="scrollHint">Scroll to fly down</p>
+
+      <p class="caption" id="capAerial">One plot on Riverfront Road,<br>between the old city and the river.</p>
+      <p class="caption" id="capRise">Twenty-one floors.<br>Four homes on each.</p>
+
+      <aside class="picker" id="picker" aria-live="polite">
+        <h2>Pick your floor</h2>
+        <p class="picker-help" id="pickerHelp">Move over the tower, then click a floor to step inside.</p>
+        <div class="picker-floor">
+          <span class="picker-num" id="pickNum">19</span>
+          <div>
+            <p class="picker-avail" id="pickAvail"></p>
+            <p class="picker-meta" id="pickMeta"></p>
+          </div>
+        </div>
+        <button class="btn btn-ember" type="button" id="pickEnter">Step inside floor 19</button>
+      </aside>
+    </div>
+  </section>
+
+  <section class="plain plain-ink" id="brief">
+    <div class="plain-in">
+      <p class="statement">One slim tower on a corner plot. Twenty-one floors, four homes on each, and no home shares a wall with another.</p>
+      <dl class="brief-facts">
+        <div><dt>Floors</dt><dd>21</dd></div>
+        <div><dt>Homes</dt><dd>84</dd></div>
+        <div><dt>Homes on a floor</dt><dd>4</dd></div>
+        <div><dt>Plot</dt><dd>1.1 acres</dd></div>
+        <div><dt>Handover</dt><dd>Dec 2029</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="plain" id="plans">
+    <div class="plain-in">
+      <h2>Two plans, both corner homes</h2>
+      <p>Every home sits on a corner of the tower, so it gets light and air from two sides. The city side has the smaller plan and the garden side adds a study.</p>
+      <div class="plans">
+        <article class="plan">
+          <div class="plan-sheet" data-plan="0"></div>
+          <h3>3 BHK, city side</h3>
+          <p class="plan-area">1,480 sq ft carpet area</p>
+          <ul class="ticks">
+            <li>Living and dining room 26 ft wide, opening to a full-width balcony</li>
+            <li>Three bedrooms, each with its own bathroom</li>
+            <li>A family lounge that can become a fourth bedroom</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <div class="plan-sheet" data-plan="3"></div>
+          <h3>3 BHK with study, garden side</h3>
+          <p class="plan-area">1,550 sq ft carpet area</p>
+          <ul class="ticks">
+            <li>The same living room and balcony, facing the garden court</li>
+            <li>A study with a door, away from the bedrooms</li>
+            <li>A staff room with its own entry from the lobby side</li>
+          </ul>
+        </article>
+      </div>
+      <button class="btn btn-ink" type="button" data-goto="0.95">Pick a floor to see what is available</button>
+    </div>
+  </section>
+
+  <section class="pair" id="inside" aria-labelledby="insideH">
+    <div class="pair-head">
+      <h2 id="insideH">The same room, ninety minutes apart</h2>
+      <p>The living rooms are 26 ft of glass. This is what that looks like from floor 19.</p>
+    </div>
+    <div class="pair-imgs">
+      <figure><img src="assets/img/living-dusk.jpg" alt="Living room at sunset, sun low over the city" loading="lazy"><figcaption>5:10 pm</figcaption></figure>
+      <figure><img src="assets/img/living-night.jpg" alt="The same living room at night with the city lit below" loading="lazy"><figcaption>6:40 pm</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="plain" id="location">
+    <div class="plain-in two">
+      <div>
+        <h2>Close to the city, clear of its noise</h2>
+        <p>The plot sits on a wide, tree-lined avenue with parks on two sides. Nothing taller than four floors stands between the tower and the western horizon, which is why the tower is turned to face the sunset.</p>
+      </div>
+      <dl class="distances">
+        <div><dt>Metro station</dt><dd>6 min</dd></div>
+        <div><dt>International school</dt><dd>8 min</dd></div>
+        <div><dt>Hospital</dt><dd>10 min</dd></div>
+        <div><dt>City centre</dt><dd>18 min</dd></div>
+        <div><dt>Airport</dt><dd>25 min</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="plain plain-dusk" id="amenities">
+    <div class="plain-in">
+      <h2>What the building shares</h2>
+      <ul class="amen">
+        <li><h3>Roof terrace</h3><p>A pergola deck on the 22nd level, open to every resident until 11 pm.</p></li>
+        <li><h3>Lap pool</h3><p>Twenty-five metres, heated in winter, on the garden side of the podium.</p></li>
+        <li><h3>Two lifts and a service lift</h3><p>Only four front doors on each floor, so the lobby stays quiet.</p></li>
+        <li><h3>Garden court</h3><p>Old trees on the plot are kept and the driveway bends around them.</p></li>
+        <li><h3>Work rooms</h3><p>Four bookable rooms on the first level for days you stay home.</p></li>
+        <li><h3>Power backup</h3><p>Full backup for homes and lifts, with solar on the roof for common areas.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="plain" id="specs">
+    <div class="plain-in two">
+      <div>
+        <h2>What the homes are built with</h2>
+        <p>The finish is the same in every home. Nothing here is an upgrade you pay extra for.</p>
+      </div>
+      <dl class="specs">
+        <div><dt>Structure</dt><dd>Earthquake-resistant concrete frame with shear walls</dd></div>
+        <div><dt>Ceiling height</dt><dd>10 ft 6 in, floor to ceiling</dd></div>
+        <div><dt>Floors</dt><dd>Italian marble in the living room, oak in the bedrooms</dd></div>
+        <div><dt>Windows</dt><dd>Double-glazed sliding doors, full height</dd></div>
+        <div><dt>Kitchen</dt><dd>Fitted, with hob, chimney and quartz counter</dd></div>
+        <div><dt>Bathrooms</dt><dd>Wall-hung fittings and a glass shower partition</dd></div>
+        <div><dt>Air conditioning</dt><dd>Concealed units in every room</dd></div>
+        <div><dt>Parking</dt><dd>Two covered spaces for each home, with a charging point</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="plain plain-dusk" id="timeline">
+    <div class="plain-in">
+      <h2>From plot to keys</h2>
+      <ol class="steps">
+        <li class="done"><time>Sep 2026</time><h3>Foundation finished</h3><p>Piling and the raft are complete.</p></li>
+        <li class="now"><time>Jun 2027</time><h3>Floor 10</h3><p>The frame rises about one floor every three weeks.</p></li>
+        <li><time>Mar 2028</time><h3>Roof slab</h3><p>The structure reaches full height.</p></li>
+        <li><time>Feb 2029</time><h3>Sample floor opens</h3><p>Finished homes you can walk through on floor 3.</p></li>
+        <li><time>Dec 2029</time><h3>Handover</h3><p>Keys, after the occupancy certificate.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="plain" id="faq">
+    <div class="plain-in two">
+      <h2>Questions buyers ask first</h2>
+      <div class="faq">
+        <details><summary>What does a home cost?</summary><p>Prices depend on the floor and the side of the tower. Book a visit and we will give you the price sheet for the floors you like.</p></details>
+        <details><summary>Is the project registered with RERA?</summary><p>This is a demo concept, so there is no registration yet. A real project page would show its RERA number and a link to the authority's record here.</p></details>
+        <details><summary>Can I see a home before it is built?</summary><p>Yes. Pick a floor on the tower above to see its living room and plans now. A finished sample floor opens in February 2029.</p></details>
+        <details><summary>How do payments work?</summary><p>Payments follow construction: a booking amount, then instalments as each stage in the timeline is finished.</p></details>
+        <details><summary>What are the monthly charges?</summary><p>Maintenance is charged per square foot of carpet area and is fixed for the first two years after handover.</p></details>
+        <details><summary>Can I get a home loan?</summary><p>The project is being submitted to the major banks for approval. We will share the list during your visit.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="visit-in">
+      <h2>See the plot and a sample home before you decide</h2>
+      <p>A visit takes about forty minutes. Bring the people you will live with.</p>
+      <button class="btn btn-ember" type="button" data-book>Book a visit</button>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><strong>Demo concept.</strong> The pictures are artist's impressions. The location, areas, availability, travel times, specifications and dates are placeholders, and no RERA number has been issued for this project.</p>
+  <p>RERA no. PLACEHOLDER/0000/2026</p>
+</footer>
+
+<!-- Inside a home -->
+<section class="view view-home" id="viewHome" hidden aria-label="Inside the home">
+  <div class="room" id="room">
+    <img src="assets/img/living-dusk.jpg" alt="Living room at sunset with glass walls facing the city">
+    <img src="assets/img/living-night.jpg" alt="" id="roomNight">
+  </div>
+  <div class="card glass">
+    <button class="back" type="button" data-back>Back to the tower</button>
+    <h2 id="homeTitle">Floor 19, home A</h2>
+    <p class="muted" id="homeSub">Living room, facing west</p>
+    <label class="slider-label" for="dusk">Your evening, before you buy</label>
+    <p class="clock" id="clock">5:10 pm</p>
+    <input type="range" id="dusk" min="0" max="100" value="0" aria-describedby="duskNote">
+    <div class="slider-ends"><span>Sunset</span><span>Night</span></div>
+    <p class="muted" id="duskNote"></p>
+    <button class="btn btn-light" type="button" id="toPlate">See the four homes on floor 19</button>
+  </div>
+</section>
+
+<!-- Floor plate -->
+<section class="view view-plate" id="viewPlate" hidden aria-label="Floor plan of the whole floor">
+  <div class="panel">
+    <button class="back" type="button" data-back>Back to the living room</button>
+    <h2 id="plateTitle">Floor 19</h2>
+    <p class="muted">Four homes around one lift lobby. The plan repeats on floors 1 to 21.</p>
+    <p class="legend"><span class="key key-open"></span>Available <span class="key key-sold"></span>Sold</p>
+    <ul class="homes" id="homeList"></ul>
+  </div>
+  <div class="plate-wrap" id="plateWrap"></div>
+</section>
+
+<!-- Unit plan -->
+<section class="view view-unit" id="viewUnit" hidden aria-label="Plan of one home">
+  <div class="panel">
+    <button class="back" type="button" data-back id="unitBack">Back to floor 19</button>
+    <h2 id="unitTitle">Home D</h2>
+    <p class="muted" id="unitSub"></p>
+    <dl class="facts">
+      <div><dt>Carpet area</dt><dd id="unitArea"></dd></div>
+      <div><dt>Balconies</dt><dd id="unitBalc"></dd></div>
+      <div><dt>Price</dt><dd>On request</dd></div>
+    </dl>
+    <div class="actions">
+      <button class="btn btn-ember" type="button" data-book>Book a visit</button>
+      <button class="btn btn-ghost" type="button" id="dlPlan">Download the plan</button>
+    </div>
+    <p class="fine">Indicative plan, not to scale.</p>
+  </div>
+  <div class="sheet" id="sheet"></div>
+</section>
+
+<dialog class="book" id="bookDlg" aria-labelledby="bookH">
+  <form method="dialog" id="bookForm">
+    <h2 id="bookH">Book a visit</h2>
+    <p class="muted" id="bookFor">We will show you the plot and a sample home.</p>
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Phone number<input name="phone" required inputmode="tel" autocomplete="tel" pattern="[0-9+ ]{8,15}"></label>
+    <label>Preferred day
+      <select name="day"><option>Saturday</option><option>Sunday</option><option>A weekday</option></select>
+    </label>
+    <div class="actions">
+      <button class="btn btn-ember" type="submit" value="send">Request the visit</button>
+      <button class="btn btn-ghost" type="button" id="bookCancel">Cancel</button>
+    </div>
+  </form>
+  <div class="book-done" id="bookDone" hidden>
+    <h2>Visit requested</h2>
+    <p id="bookDoneText"></p>
+    <p class="fine">This is a demo, so the request was not sent anywhere.</p>
+    <button class="btn btn-light" type="button" id="bookClose">Close</button>
+  </div>
+</dialog>
+
+<script src="app.js?v=3"></script>
+</body>
+</html>
